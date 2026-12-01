@@ -1,0 +1,19 @@
+# Igor Abreu Nascimento
+
+> Analista de Dados em São Paulo, Brasil. Formado em Ciência da Computação pela Universidade Paulista (UNIP), com conclusão em 2026. Trabalha como Analista de Dados na Rm Digital desde agosto de 2025.
+
+## Experiência
+
+- Rm Digital, Analista de Dados (agosto de 2025 até o momento): análise de campanhas de marketing, criação de dashboards e relatórios, extração e tratamento de dados, uso de Google Analytics 4, implementação e gerenciamento de tags com Google Tag Manager e identificação de oportunidades e tendências.
+
+## Conhecimentos
+
+- Análise e manipulação de dados: Excel, SQL, Python, Pandas
+- Visualização de dados: Power BI, Looker Studio
+- Analytics e marketing digital: Google Analytics 4, Google Tag Manager
+
+## Contato
+
+- E-mail: igorabreu.dev@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/igoranascimento/)
+- [GitHub](https://github.com/igorigu)

@@ -1,0 +1,73 @@
+[
+  {
+    "name": "customer_behavior",
+    "description": "Análise de comportamento de compra de clientes de varejo: limpeza de dados em Python (pandas), análise de negócio em SQL (PostgreSQL) e dashboard interativo no Power BI.",
+    "url": "https://github.com/igorigu/customer_behavior",
+    "homepage": null,
+    "language": "Python",
+    "topics": [
+      "business-intelligence",
+      "customer-behavior",
+      "dashboard",
+      "data-analysis",
+      "data-cleaning",
+      "data-visualization",
+      "exploratory-data-analysis",
+      "pandas",
+      "postgresql",
+      "power-bi",
+      "psycopg2",
+      "python",
+      "sql",
+      "sqlalchemy"
+    ],
+    "pushedAt": "2026-12-01T22:52:31Z"
+  },
+  {
+    "name": "short-url",
+    "description": "Encurtador de URLs com expiração, estatísticas de cliques (pandas) e relatório em Excel. API em Python/FastAPI e front-end em Angular, na Vercel com PostgreSQL (Neon).",
+    "url": "https://github.com/igorigu/short-url",
+    "homepage": "https://short-url-ashen.vercel.app",
+    "language": "Python",
+    "topics": [
+      "analytics",
+      "angular",
+      "docker",
+      "fastapi",
+      "neon",
+      "openpyxl",
+      "pandas",
+      "postgresql",
+      "pytest",
+      "python",
+      "short-url",
+      "sqlalchemy",
+      "typescript",
+      "url-shortener",
+      "vercel"
+    ],
+    "pushedAt": "2026-12-01T22:57:37Z"
+  },
+  {
+    "name": "download-link",
+    "description": "Baixe músicas do YouTube em MP3, uma a uma ou em lote, com histórico e relatórios. FastAPI + Angular.",
+    "url": "https://github.com/igorigu/download-link",
+    "homepage": "https://download-link-production.up.railway.app",
+    "language": "Python",
+    "topics": [
+      "angular",
+      "docker",
+      "fastapi",
+      "ffmpeg",
+      "mp3",
+      "pandas",
+      "python",
+      "sqlite",
+      "typescript",
+      "youtube-downloader",
+      "youtube-to-mp3",
+      "yt-dlp"
+    ],
+    "pushedAt": "2026-12-01T22:21:28Z"
+  }
+]

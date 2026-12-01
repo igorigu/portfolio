@@ -1,0 +1,142 @@
+@import 'tailwindcss';
+
+/* Tokens da identidade visual */
+@theme {
+  --color-canvas: #0b0f19;
+  --color-canvas-2: #111827;
+  --color-surface: #172033;
+  --color-line: #263449;
+  --color-fg: #f8fafc;
+  --color-muted: #94a3b8;
+  --color-accent: #3b82f6;
+  --color-accent-soft: #60a5fa;
+  /* Tons mais escuros do azul garantem contraste AA com texto branco nos botões. */
+  --color-accent-strong: #2563eb;
+  --color-accent-deep: #1d4ed8;
+
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+    background-color: var(--color-canvas);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv11', 'ss01';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: rgb(59 130 246 / 0.35);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent-soft);
+    outline-offset: 3px;
+  }
+}
+
+/* Fundo do hero: grade fina com máscara radial e brilho azul discreto. Estático. */
+.hero-backdrop {
+  background:
+    radial-gradient(60% 50% at 75% 20%, rgb(59 130 246 / 0.14), transparent 70%),
+    radial-gradient(40% 40% at 10% 90%, rgb(59 130 246 / 0.06), transparent 70%);
+}
+
+.hero-backdrop::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgb(38 52 73 / 0.45) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(38 52 73 / 0.45) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 35%, #000 30%, transparent 80%);
+}
+
+.projects-grid {
+  background-image: radial-gradient(rgb(38 52 73 / 0.7) 1px, transparent 1px);
+  background-size: 22px 22px;
+  mask-image: radial-gradient(ellipse 60% 70% at 50% 50%, #000 20%, transparent 75%);
+}
+
+/*
+ * Animação de entrada das seções.
+ * A classe .js é adicionada no <head> apenas quando há JavaScript, então o conteúdo
+ * nunca fica escondido para quem navega sem JS ou para crawlers.
+ */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Gráfico decorativo do hero: linhas desenhadas uma única vez ao carregar. */
+.chart-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: chart-draw 1.8s cubic-bezier(0.65, 0, 0.35, 1) 0.4s forwards;
+}
+
+.chart-fade {
+  opacity: 0;
+  animation: chart-fade-in 0.8s ease-out var(--d, 1s) forwards;
+}
+
+@keyframes chart-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes chart-fade-in {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .chart-line,
+  .chart-fade {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
